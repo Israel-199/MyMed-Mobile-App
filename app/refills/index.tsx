@@ -77,7 +77,7 @@ export default function RefillTrackerScreen() {
     } else {
       return {
         status: "Good",
-        color: "#4CAF50",
+        color: "#3b62bcff",
         backgroundColor: "#E8F5E9",
       };
     }
@@ -86,7 +86,7 @@ export default function RefillTrackerScreen() {
   return (
     <View style={styles.container}>
       <LinearGradient
-        colors={["#1a8e2d", "#146922"]}
+        colors={["#2c5cccff", "#05339C"]}
         style={styles.headerGradient}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 0 }}
@@ -98,7 +98,7 @@ export default function RefillTrackerScreen() {
             onPress={() => router.back()}
             style={styles.backButton}
           >
-            <Ionicons name="chevron-back" size={28} color="#1a8e2d" />
+            <Ionicons name="chevron-back" size={28} color="#2c5cccff" />
           </TouchableOpacity>
           <Text style={styles.headerTitle}>Refill Tracker</Text>
         </View>
@@ -384,7 +384,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   addButton: {
-    backgroundColor: "#1a8e2d",
+    backgroundColor: "#2c5cccff",
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderRadius: 20,

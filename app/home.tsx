@@ -215,11 +215,10 @@ export default function HomeScreen() {
     };
   }, []);
 
-  // Use useFocusEffect for subsequent updates
   useFocusEffect(
     useCallback(() => {
       const unsubscribe = () => {
-        // Cleanup if needed
+
       };
 
       loadMedications();

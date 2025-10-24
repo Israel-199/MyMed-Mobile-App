@@ -134,7 +134,7 @@ export default function CalendarScreen() {
           </View>
           {taken ? (
             <View style={styles.takenBadge}>
-              <Ionicons name="checkmark-circle" size={20} color="#4CAF50" />
+              <Ionicons name="checkmark-circle" size={20} color="#345ab1ff" />
               <Text style={styles.takenText}>Taken</Text>
             </View>
           ) : (
@@ -159,7 +159,7 @@ export default function CalendarScreen() {
   return (
     <View style={styles.container}>
       <LinearGradient
-        colors={["#1a8e2d", "#146922"]}
+        colors={["#2c5cccff", "#05339C"]}
         style={styles.headerGradient}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 0 }}
@@ -171,7 +171,7 @@ export default function CalendarScreen() {
             onPress={() => router.back()}
             style={styles.backButton}
           >
-            <Ionicons name="chevron-back" size={28} color="#1a8e2d" />
+            <Ionicons name="chevron-back" size={28} color="#2c5cccff" />
           </TouchableOpacity>
           <Text style={styles.headerTitle}>Calendar</Text>
         </View>
@@ -333,7 +333,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#1a8e2d15",
   },
   todayText: {
-    color: "#1a8e2d",
+    color: "#2c5cccff",
     fontWeight: "600",
   },
   hasEvents: {
@@ -343,7 +343,7 @@ const styles = StyleSheet.create({
     width: 4,
     height: 4,
     borderRadius: 2,
-    backgroundColor: "#1a8e2d",
+    backgroundColor: "#2c5cccff",
     position: "absolute",
     bottom: "15%",
   },
@@ -423,7 +423,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
   },
   takenText: {
-    color: "#4CAF50",
+    color: "#2c5cccff",
     fontWeight: "600",
     fontSize: 14,
     marginLeft: 4,

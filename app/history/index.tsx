@@ -108,7 +108,7 @@ export default function HistoryScreen() {
   return (
     <View style={styles.container}>
       <LinearGradient
-        colors={["#1a8e2d", "#146922"]}
+        colors={["#2c5cccff", "#05339C"]}
         style={styles.headerGradient}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 0 }}
@@ -120,7 +120,7 @@ export default function HistoryScreen() {
             onPress={() => router.back()}
             style={styles.backButton}
           >
-            <Ionicons name="chevron-back" size={28} color="#1a8e2d" />
+            <Ionicons name="chevron-back" size={28} color="#2c5cccff" />
           </TouchableOpacity>
           <Text style={styles.headerTitle}>History Log</Text>
         </View>
@@ -228,9 +228,9 @@ export default function HistoryScreen() {
                         <Ionicons
                           name="checkmark-circle"
                           size={16}
-                          color="#4CAF50"
+                          color="#3c65c4ff"
                         />
-                        <Text style={[styles.statusText, { color: "#4CAF50" }]}>
+                        <Text style={[styles.statusText, { color: "#2c5cccff" }]}>
                           Taken
                         </Text>
                       </View>
@@ -333,8 +333,8 @@ const styles = StyleSheet.create({
     borderColor: "#e0e0e0",
   },
   filterButtonActive: {
-    backgroundColor: "#1a8e2d",
-    borderColor: "#1a8e2d",
+    backgroundColor: "#2c5cccff",
+    borderColor: "#2c5cccff",
   },
   filterText: {
     fontSize: 14,

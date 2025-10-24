@@ -51,7 +51,7 @@ export default function SplashScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#2196F3",
+    backgroundColor: "#2c5cccff",
     alignItems: "center",
     justifyContent: "center",
   },

@@ -12,6 +12,8 @@ import * as LocalAuthentication from "expo-local-authentication";
 import { Ionicons } from "@expo/vector-icons";
 import { LinearGradient } from "expo-linear-gradient";
 
+
+
 const { width } = Dimensions.get("window");
 
 export default function AuthScreen() {
@@ -19,6 +21,8 @@ export default function AuthScreen() {
   const [isAuthenticating, setIsAuthenticating] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [hasBiometrics, setHasBiometrics] = useState(false);
+  const [language, setLanguage] = useState('en'); 
+
 
   useEffect(() => {
     checkBiometrics();
@@ -62,10 +66,10 @@ export default function AuthScreen() {
   }
 };
 
-
   return (
     <LinearGradient colors={["#2351beff", "#05339C"]} style={styles.container}>
-      <View style={styles.content}>
+
+       <View style={styles.content}>
         <View style={styles.iconContainer}>
           <Ionicons name="medical-sharp" size={80} color="white" />
         </View>
@@ -117,6 +121,21 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
   },
+  languageContainer: {
+  position: 'absolute',
+  top: 50,      // adjust based on your design
+  right: 20,
+  backgroundColor: 'rgba(255,255,255,0.2)',
+  paddingVertical: 6,
+  paddingHorizontal: 12,
+  borderRadius: 12,
+  zIndex: 10,
+},
+languageText: {
+  color: 'white',
+  fontWeight: 'bold',
+  fontSize: 14,
+},
   content: {
     flex: 1,
     padding: 20,
